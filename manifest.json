@@ -1,0 +1,20 @@
+{
+  "name": "CampusCore — School App",
+  "short_name": "CampusCore",
+  "description": "Powered by CC Rajan Pur — Schedule, Admissions, Teacher Jobs & Study Material",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "lang": "ur",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
